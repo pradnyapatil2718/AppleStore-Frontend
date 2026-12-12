@@ -165,7 +165,7 @@ function Details() {
                                     style={{ minHeight: "420px" }}
                                 >
                                     <img
-                                        src={`${API_BASE_URL}/media/products/${product.ProductImage}`}
+                                       src={product.ProductImage}
                                         alt={product.ProductName}
                                         className="img-fluid"
                                         style={{

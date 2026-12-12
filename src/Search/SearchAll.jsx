@@ -61,7 +61,7 @@ const showProduct = async () => {
                             )}
                                 <img
                                     className="card-img-top"
-                                  src={`${import.meta.env.VITE_API_URL}/media/products/${p.ProductImage}`}
+                                 src={p.ProductImage}
                                     alt={p.ProductName}
                                     style={{height:"220px", objectFit:"contain"}}
                                 />

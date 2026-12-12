@@ -99,7 +99,7 @@ function CartItem() {
                                                             <td>
                                                                 <div className="d-flex align-items-center gap-3">
                                                                     <img
-                                                                        src={`${API_BASE_URL}/media/products/${item.ProductImage}`}
+                                                                       src={item.ProductImage}
                                                                         alt={item.ProductName}
                                                                         width="75"
                                                                         height="75"

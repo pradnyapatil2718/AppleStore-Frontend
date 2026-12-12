@@ -435,7 +435,7 @@ const pendingOrders = orders.filter(order =>
                                 >
                                     {product.ProductImage ? (
                                         <img
-                                           src={`${API_BASE_URL}/media/products/${product.ProductImage}`}
+                                           src={product.ProductImage}
                                             alt={product.ProductName}
                                         />
                                     ) : (

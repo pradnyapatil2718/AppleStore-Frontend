@@ -433,7 +433,7 @@ function Payment() {
                                                         }}
                                                     >
                                                         <img
-                                                            src={`${API_BASE_URL}/media/products/${product.ProductImage}`}
+                                                           src={product.ProductImage}
                                                             alt={product.ProductName}
                                                             className="w-100 h-100"
                                                             style={{ objectFit: "contain" }}

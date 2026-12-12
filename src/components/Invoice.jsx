@@ -206,7 +206,7 @@ function Invoice() {
                                                 <td>
                                                     {item.ProductImage && (
                                                         <img
-                                                            src={`${API_BASE_URL}/media/products/${item.ProductImage}`}
+                                                           src={item.ProductImage}
                                                             alt={item.ProductName}
                                                             width="65"
                                                             height="65"
