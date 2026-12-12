@@ -1,5 +1,5 @@
 
-import API_BASE_URL from "../config";
+import API_BASE_URL from "../Config";
 import { useState, useEffect } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { useForm } from "react-hook-form";

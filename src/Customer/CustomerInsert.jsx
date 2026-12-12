@@ -3,7 +3,7 @@ import { useState } from "react"
 import { useNavigate } from "react-router-dom"
 import { useForm } from "react-hook-form"
 import axios from "axios"
-import API_BASE_URL from "../config"
+import API_BASE_URL from "../Config"
 
 function CustomerInsert() {
        const API_URL = API_BASE_URL + "/api/customer/"
