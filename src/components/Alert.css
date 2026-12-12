@@ -1,0 +1,25 @@
+.swal2-popup {
+    border-radius: 18px !important;
+    padding: 25px !important;
+    font-family: Arial, sans-serif;
+}
+
+.swal2-title {
+    font-size: 24px !important;
+    font-weight: 600 !important;
+}
+
+.swal2-html-container {
+    font-size: 15px !important;
+}
+
+.swal2-confirm {
+    border-radius: 8px !important;
+    padding: 10px 25px !important;
+    font-weight: 600 !important;
+}
+
+.swal2-cancel {
+    border-radius: 8px !important;
+    padding: 10px 25px !important;
+}
