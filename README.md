@@ -1,16 +1,117 @@
-# React + Vite
+# 🍎 Apple Store – E-commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive e-commerce web application built using React.js and Vite. This project allows customers to browse Apple products, view product details, manage shopping carts and interact with an online shopping interface.
 
-Currently, two official plugins are available:
+## 🌐 Live Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visit Apple Store](https://applestore-drab-chi.vercel.app)
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Bootstrap
+- React Router DOM
+- Axios
+- Vite
 
-## Expanding the Oxlint configuration
+## ✨ Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Responsive homepage
+- Product listing and searching
+- Product details
+- Customer registration and login
+- Shopping cart management
+- Order management
+- Payment-related functionality
+- Admin dashboard
+- REST API integration
+- Reusable React components
+- Custom React hooks
+
+## 🏗️ Application Architecture
+
+```text
+React Frontend
+      |
+      | Axios / REST API
+      |
+Django REST Framework
+      |
+      |
+TiDB Cloud Database
+```
+
+## 📁 Project Structure
+
+```text
+src/
+├── Animation/
+├── Search/
+├── components/
+├── Config.js
+├── App.jsx
+└── main.jsx
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/pradnyapatil2718/AppleStore-Frontend.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd AppleStore-Frontend
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env` file in the root directory.
+
+```env
+VITE_API_URL=https://your-render-backend.onrender.com
+```
+
+Replace the URL with your actual backend URL.
+
+### 5. Start the development server
+
+```bash
+npm run dev
+```
+
+## 🔗 Backend Repository
+
+[Apple Store Backend – Django](ADD_BACKEND_REPOSITORY_URL)
+
+## 🚀 Deployment
+
+| Component | Platform |
+|---|---|
+| Frontend | Vercel |
+| Backend | Render |
+| Database | TiDB Cloud |
+
+## 👩‍💻 Developer
+
+**Pradnya Patil**
+
+Aspiring Full Stack Developer
+
+[GitHub Profile](https://github.com/pradnyapatil2718)
+
+---
+
+⭐ Thank you for visiting my project!
