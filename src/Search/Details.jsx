@@ -122,7 +122,7 @@ function Details() {
                 }
             )
 
-            console.log("Cart Response:", res.data)
+            // console.log("Cart Response:", res.data)
 
             await showCart()
 

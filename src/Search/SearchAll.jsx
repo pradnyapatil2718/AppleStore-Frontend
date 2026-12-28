@@ -14,11 +14,11 @@ function SearchAll(){
    
 const showProduct = async () => {
     try {
-        console.log("API URL:", Product_API_URL)
+        // console.log("API URL:", Product_API_URL)
 
         const res = await axios.get(Product_API_URL)
 
-        console.log("Product Response:", res.data)
+        // console.log("Product Response:", res.data)
 
         setProduct(res.data)
         setError("")

@@ -25,7 +25,7 @@ function Login() {
                 Password: data.Password
             })
 
-            console.log("Login Response:", response.data)
+           
 
             if (response.data.message === "Login successful") {
                 login(

@@ -78,13 +78,13 @@ function Invoice() {
 
             const paymentResponse = await axios.get(payment_API, config)
 
-            console.log("Payment API Response:", paymentResponse.data)
+            // console.log("Payment API Response:", paymentResponse.data)
 
             const paymentData = paymentResponse.data.find(
                 m => Number(m.OrderId) === Number(orderID)
             )
 
-            console.log("Matched Payment:", paymentData)
+            // console.log("Matched Payment:", paymentData)
 
             setPayment(paymentData || null)
 
